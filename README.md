@@ -1,8 +1,8 @@
 # World's Worst Alarm Clock: Wake the Cat
 
 ![make.fun](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3.svg)
-![rank](https://make.fun/badge/Chapo1245/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3-chapo124574/rank.svg)
-![reward](https://make.fun/badge/Chapo1245/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3-chapo124574/reward.svg)
+![rank](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/Chapo1245/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3-chapo124574/rank.svg)
+![reward](https://make.fun/badge/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3/Chapo1245/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3-chapo124574/reward.svg)
 
 Entry for [World's Worst Alarm Clock: Wake the Cat](https://make.fun/bounty/u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3) on make.fun.
 
